@@ -1,5 +1,4 @@
-# Auto detect text files and perform LF normalization
 * text=auto
-
-**/dist/** linguist-generated
-**/node_modules/** linguist-vendored
+delivery-app.svl/dist/* linguist-generated
+delivery-app.svl/dist/**/* linguist-generated
+dist/* linguist-generated
